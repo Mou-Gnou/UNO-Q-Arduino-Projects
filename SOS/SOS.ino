@@ -42,3 +42,5 @@ void loop()
         digitalWrite(LED3_R, OFF); // Turn OFF the LED
         delay(200);                // Wait 200ms
     }
+    delay(500); // Wait 500ms before repeating whole sequence
+}
