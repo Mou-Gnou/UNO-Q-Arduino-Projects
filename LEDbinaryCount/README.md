@@ -4,7 +4,7 @@
 
 Huit LED affichent en binaire un compteur qui va de 0 à 255, avec une valeur toutes les 500 ms.
 
-[▶️ Voir la vidéo de démonstration](Video/LedbinarycountCompressed.mp4)
+https://github.com/user-attachments/assets/5fff56f6-1614-4073-8534-a57a63899000
 
 ![Montage sur breadboard](../LEDchase/img/Setup.jpg)
 
