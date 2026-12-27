@@ -4,7 +4,7 @@
 
 Eight LEDs display in binary a counter running from 0 to 255, with a new value every 500 ms.
 
-[▶️ Watch the demo video](Video/LedbinarycountCompressed.mp4)
+https://github.com/user-attachments/assets/c5d583a5-cccc-4ac1-97fc-64fc9ec6378a
 
 ![Breadboard setup](../LEDchase/img/Setup.jpg)
 
