@@ -49,9 +49,9 @@ void WritePort(byte value)
 //
 void loop()
 {
-    Count++; // Increment count
-    if (Count > 255)
-        Count = 0;    // If count>255, reset to 0
-    WritePort(Count); // Display result
+    count++; // Increment count
+    if (count > 255)
+        count = 0;    // If count>255, reset to 0
+    WritePort(count); // Display result
     delay(500);       // 500ms delay
 }
